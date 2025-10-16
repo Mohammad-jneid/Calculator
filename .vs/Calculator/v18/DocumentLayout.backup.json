@@ -70,7 +70,8 @@
               "RelativeToolTip": "Form1.Designer.cs",
               "ViewState": "AgIAAM8AAAAAAAAAAAA1wNgAAABbAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-05T18:09:38.028Z"
+              "WhenOpened": "2025-10-05T18:09:38.028Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -80,7 +81,7 @@
               "RelativeDocumentMoniker": "Form1.cs",
               "ToolTip": "C:\\Users\\messi\\OneDrive\\Desktop\\MyProjects\\Calaulator\\Form1.cs",
               "RelativeToolTip": "Form1.cs",
-              "ViewState": "AgIAAMEAAAAAAAAAAAAIwMIAAAAJAAAAAAAAAA==",
+              "ViewState": "AgIAAGkAAAAAAAAAAAAqwF8AAAAUAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-04T20:29:51.143Z",
               "EditorCaption": ""
@@ -91,10 +92,11 @@
               "Title": "Form1.cs [Design]",
               "DocumentMoniker": "C:\\Users\\messi\\OneDrive\\Desktop\\MyProjects\\Calaulator\\Form1.cs",
               "RelativeDocumentMoniker": "Form1.cs",
-              "ToolTip": "C:\\Users\\messi\\OneDrive\\Desktop\\Calaulator\\Form1.cs [Design]",
-              "RelativeToolTip": "..\\..\\Calaulator\\Form1.cs [Design]",
+              "ToolTip": "C:\\Users\\messi\\OneDrive\\Desktop\\MyProjects\\Calaulator\\Form1.cs [Design]",
+              "RelativeToolTip": "Form1.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-04T20:29:51.485Z"
+              "WhenOpened": "2025-10-04T20:29:51.485Z",
+              "EditorCaption": " [Design]"
             }
           ]
         },
